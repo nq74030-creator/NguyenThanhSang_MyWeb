@@ -1,3 +1,3 @@
-<footer class="text-center text-muted bg-light border-top py-3">
-    © <?= date("Y") ?> MyShop Admin
+<footer class="admin-footer">
+    © <?= date("Y") ?> MyShop · Project thực hành Lập trình Web PHP
 </footer>
